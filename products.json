@@ -1,0 +1,6 @@
+[
+  { "id": 1, "name": "a", "quantity": 5 },
+  { "id": 2, "name": "b", "quantity": 15 },
+  { "id": 3, "name": "c", "quantity": 25 },
+  { "id": 4, "name": "d", "quantity": 35 }
+]

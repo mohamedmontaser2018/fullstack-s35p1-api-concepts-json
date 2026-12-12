@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" font-family="Segoe UI, Arial" font-size="22">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z"/></marker></defs>
+  <rect x="20" y="320" width="200" height="100" fill="#e7f1ff" stroke="#000"/><text x="120" y="362" text-anchor="middle">Front</text><text x="120" y="392" text-anchor="middle">Browser</text>
+  <rect x="280" y="110" width="200" height="100" fill="#fff3cd" stroke="#000"/><text x="380" y="152" text-anchor="middle">API</text><text x="380" y="182" text-anchor="middle">Server (link)</text>
+  <rect x="660" y="30" width="200" height="100" fill="#d1e7dd" stroke="#000"/><text x="760" y="88" text-anchor="middle">Back</text>
+  <ellipse cx="700" cy="370" rx="100" ry="65" fill="#f8d7da" stroke="#000"/><text x="700" y="378" text-anchor="middle">DB</text>
+  <line x1="200" y1="315" x2="330" y2="215" stroke="#000" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/><text x="285" y="280">Ajax</text>
+  <line x1="655" y1="80" x2="485" y2="150" stroke="#000" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="760" y1="135" x2="720" y2="300" stroke="#000" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="610" y1="340" x2="460" y2="215" stroke="#000" stroke-width="2" marker-end="url(#a)"/>
+</svg>
